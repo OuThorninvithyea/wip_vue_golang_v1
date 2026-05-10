@@ -1,0 +1,15 @@
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from './router/index.js'
+import '@/css/styles.css'
+import '@/css/post.css'
+import '@/css/search.css'
+import '@/css/more.css'
+import '@/css/login.css'
+import '@/css/join.css'
+import '@/css/project.css'
+import '@/css/pro.css'
+import '@/css/user.css'
+import '@/css/posttwo.css'
+
+createApp(App).use(router).mount('#app')

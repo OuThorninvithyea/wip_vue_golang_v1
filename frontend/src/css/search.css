@@ -1,0 +1,294 @@
+/* Search Bar */
+.search-page .search-post-page  {
+    display: flex;
+    flex-direction: row;
+    padding: 16px;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--color-border);
+    border-bottom: none;
+}
+
+.search-page .post:nth-child(1) {
+    border-top: 1px solid var(--color-border);
+}
+
+.search-page .post {
+    border-top: none;
+}
+
+/* Post Cards */
+.search-page .post {
+    justify-content: center;
+    border-left: none;
+    border-right: none;
+}
+
+
+.search-page .search-post-page input {
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    border: none;
+}
+
+.search-page .search-post-page input::placeholder {
+    padding-left: 10px;
+}
+
+.search-page .search-post-page input:focus {
+    outline: 1px solid var(--color-text-primary);
+    outline-offset: -1px;
+}
+
+.search-page .search-post-page span {
+    background-color: #00c951;
+    padding: 8px 12px 8px 12px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.search-page .search-post-page span:hover {
+    background-color: #01a241;
+}
+
+/* Switch Bar */
+.search-page .post-contents-switch-bar-btn {
+    display: flex;
+    width: 100%;
+    border: 1px solid var(--color-border);
+    border-top: none;
+    border-bottom: none;
+}
+.search-page .post-contents-switch-bar-btn a {
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+    font-weight: 500;
+    cursor: pointer;
+    color: #404040;
+    border-bottom: 3px solid transparent;
+}
+
+.search-page .post-contents-switch-bar-btn a:hover {
+    background-color: oklch(0.269 0 0 / 0.05);
+    text-decoration: none;
+}
+
+.search-page .post-contents-switch-bar-btn .active-tap {
+    color: var(--color-text-primary);
+    border-bottom: 3px solid #404040;
+}
+
+.search-page .post-contents-switch-bar-btn .not-active {
+    color: #404040;
+    border-bottom: 3px solid transparent;
+}
+
+.search-page .not-active:focus {
+    color: var(--color-text-primary);
+    border-bottom: 3px solid #404040;
+    outline: none;
+}
+
+.search-page .active-tap:active {
+    color: #404040;
+    border-bottom: none;
+}
+
+.search-page .active-tap:focus {
+    color: var(--color-text-primary);
+    border-bottom: 3px solid #404040;
+    outline: none;
+}
+
+/* Search Operators */
+.search-page .search-operators {
+    width: 100%;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+
+.search-page .search-operators h3 {
+    padding: 12px 16px 0px 16px;
+    font-weight: 500;
+}
+
+.search-page .search-ops-contents {
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 16px 16px 16px;
+    font-weight: 300;
+}
+
+.search-page .search-ops-title  {
+    font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+    font-weight: bold;
+}
+
+.search-page .search-results-panel {
+    border: 1px solid var(--color-border);
+    border-top: none;
+}
+
+.search-page .search-results-panel .post {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.search-page .search-results-panel .post:last-child {
+    border-bottom: none;
+}
+
+.search-page .search-users-results {
+    display: flex;
+    flex-direction: column;
+}
+
+.search-page .search-user-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.search-page .search-user-card:last-child {
+    border-bottom: none;
+}
+
+.search-page .search-user-main {
+    display: flex;
+    gap: 12px;
+}
+
+.search-page .search-user-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.search-page .search-user-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.search-page .search-user-bio {
+    color: gray;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.search-page .search-user-bio a {
+    color: #0066ff;
+}
+
+.search-page .search-user-follow {
+    background-color: #000000;
+    color: var(--color-white);
+    border-radius: var(--border-radius-pill);
+    padding: 8px 14px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.search-page .search-discussion-card {
+    gap: 12px;
+}
+
+.search-page .search-discussion-body {
+    padding: 0 16px;
+}
+
+.search-page .search-discussion-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-page .search-discussion-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.search-page .search-discussion-label p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: oklch(0.723 0.219 149.579);
+    color: var(--color-white);
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    height: 20px;
+}
+
+.search-page .search-discussion-label.red p {
+    background-color: oklch(57.7% .245 27.325);
+}
+
+.search-page .search-discussion-label.roast p {
+    background-color: oklch(97.3% .071 103.193);
+    color: oklch(57.7% .245 27.325);
+}
+
+.search-page .search-discussion-label h3 {
+    font-weight: 650;
+}
+
+.search-page .search-discussion-desc {
+    color: #404040;
+}
+
+.search-page .search-discussion-footer {
+    padding: 0 16px;
+}
+
+.search-page .read-post {
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-pill);
+    color: var(--color-black);
+    padding: 8px 16px;
+}
+
+.search-page .replies {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.search-page .replies img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+.search-page .replies-num {
+    display: flex;
+    gap: 4px;
+    font-size: 16px;
+}
+
+@media (max-width: 639px) {
+    .search-page .search-user-card {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,4 @@
+/* Post Page Switch Bar Override */
+.post-page .post-contents-switch-bar-btn {
+    gap: 0;
+}
