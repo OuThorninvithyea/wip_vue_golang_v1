@@ -1,0 +1,721 @@
+/* Layout */
+.join-page.main{
+    width: 100%;
+    max-width: 100vw;
+    overflow: hidden;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+}
+
+.join-page .main-left {
+    position: relative;
+    width: 50%;
+    padding: 50px 78px 78px 78px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.join-page .main-left > * {
+    width: 100%;
+    max-width: 380px;
+}
+
+.join-page .main-left > .pro-deal-card {
+    max-width: 412px;
+}
+
+.join-page .main-right {
+    width: 50%;
+    padding: 50px 78px 78px 78px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0;
+    filter: drop-shadow(0 1px 10px rgba(0, 0, 0, 0.1));
+}
+
+/* Subscription Overview */
+.join-page .subscriptions-overview{
+    display: flex;
+    gap: 24px;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.join-page .subscriptions-overview img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.join-page .sub-overview-header a  {
+    font-weight: 500;
+    font-size: 14px;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.join-page .sub-overview-header a:hover{
+    text-decoration: none;
+}
+
+.join-page .sub-price-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.join-page .sub-price-info-header h4{
+    font-size: 16px;
+    opacity: 0.8;
+    color: #1a1a1aa6;
+    font-weight: 500;
+}
+
+.join-page .sub-price {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 36px;
+    font-weight: 500;
+    height: 46.8px;
+}
+
+.join-page .sub-price span{
+    display: flex;
+    width: 41px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1aa6;
+}
+
+.join-page .sub-price-discount {
+    display: none;
+    margin-bottom: 20px;
+}
+
+.join-page .sub-price-discount p {
+    font-size: 14px;
+    color: #1a1a1aa6;
+}
+
+.join-page .sub-price-discount p span {
+    text-decoration: line-through;
+}
+
+/* Pro Deal Card */
+.join-page .pro-deal-card{
+    font-weight: 400;
+    width: 412px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+.join-page .pro-deal-title {
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.join-page .pro-deal-title p {
+    font-size: 12px;
+    color: #a0a0a0;
+}
+
+.join-page .pro-deal-info {
+    font-size: 14px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.join-page .pro-deal-info h4{
+     font-weight: 400;
+}
+
+/* Deal Benefits Bar */
+.join-page .pro-deal-benefits {
+    position: relative;
+    width: 100%;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 16px;
+    background-color: #1a1a1a0d;
+    border-radius: 6px;
+    border-top: 1px solid var(--color-border);
+    border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+}
+
+.join-page .pro-deal-benefits::after{
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border: 1px solid oklab(0.723 -0.18885 0.110891);
+    border-radius: 6px;
+    clip-path: inset(0 100% 0 0);
+    pointer-events: none;
+    opacity: 1;
+}
+.join-page .pro-deal-benefits.active::after{
+    animation: sweep 0.5s ease forwards;
+}
+
+/* Sweep Animation */
+@keyframes sweep{
+    0%{
+        clip-path: inset(0 100% 0 0);
+        opacity: 1;
+    }
+    50%{
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+    }
+    100%{
+        clip-path: inset(0 0 0 0);
+        opacity: 0;
+    }
+}
+
+.join-page .deal-benefit-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.join-page .save-deal{
+    padding: 1px 6px;
+    background-color: #cbf4c9;
+    border-radius: 6px;
+    color: #0e6245;
+}
+
+/* Toggle Switch */
+.join-page .toggle {
+    position: relative;
+    display: inline-block;
+    width: 28px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.join-page .toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.join-page .toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 24px;
+    transition: 0.3s;
+    width: 28px;
+    height: 16px;
+}
+
+.join-page .toggle-slider::before {
+    content: "";
+    position: absolute;
+    height: 14px;
+    width: 14px;
+    left: 0px;
+    bottom: 0px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.join-page .toggle input:checked + .toggle-slider {
+    background-color: #24b47e;
+    border: 1px solid #24b47e;
+}
+
+.join-page .toggle input:checked + .toggle-slider::before {
+    transform: translateX(12px);
+    background-color: var(--color-white);
+    border: 1px solid #24b47e;
+}
+
+/* Form Container */
+.join-page .sub-fill-in {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+}
+
+.join-page .border-sperate {
+    width: 100%;
+    height: 1px;
+    padding: 16px;
+    background-color: var(--color-border);
+}
+
+/* Totals */
+.join-page .totals {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 32px;
+}
+
+.join-page .sub-total {
+    border-top: 1px solid #e0e0e0;
+    padding: 16px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #4a4a4a;
+}
+
+.join-page .total-due {
+    border-top: 1px solid #e0e0e0;
+    padding: 16px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 400;
+    color: #1a1a1a;
+}
+
+.join-page .fill-in-header {
+    padding: 0px 0px 12px 0px;
+}
+
+.join-page .fill-in-header h4, .join-page .fill-in-payment h4 {
+    font-size: 18px;
+    font-weight: 400;
+    color: #666;
+    margin: 0;
+}
+
+.join-page .fill-in-payment {
+    padding: 24px 0px 12px 0px;
+}
+
+/* Email Input */
+.join-page .email-input {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin-bottom: 8px;
+}
+
+.join-page .email-input label, .join-page .stripe-card-group label, .join-page .input-group label {
+    color: #4a4a4a;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.join-page .email-input input, .join-page .input-group input, .join-page .input-group select {
+    font-size: 14px;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    width: 100%;
+    outline: none;
+    background-color: #fff;
+    color: #1a1a1a;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+.join-page .email-input input::placeholder, .join-page .input-group input::placeholder, .join-page .stripe-card-top input::placeholder, .join-page .stripe-card-bottom input::placeholder {
+    color: #a0a0a0;
+}
+
+.join-page .email-input input:focus, .join-page .input-group input:focus, .join-page .input-group select:focus {
+    border-color: #0066ff;
+    border: none;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 0 0 2.5px rgba(0, 102, 255, 0.4);
+}
+
+/* Payment Info */
+.join-page .payment-fill-info {
+    display: flex;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    flex-direction: column;
+    margin-bottom: 16px;
+    background-color: #fff;
+}
+
+.join-page .payment-type {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 16px;
+    gap: 12px;
+    border-bottom: 1px solid #e0e0e0;
+    font-weight: 500;
+    font-size: 14px;
+    color: #1a1a1a;
+    border-bottom: none;
+}
+
+.join-page .payment-type svg {
+    width: 16px;
+    height: 16px;
+}
+
+.join-page .card-info {
+    display: flex;
+    padding: 0px 16px 16px 16px;
+    flex-direction: column;
+}
+
+.join-page .card-info label {
+    font-weight: normal;
+    color: #666;
+}
+
+/* Stripe Card Input */
+.join-page .stripe-card-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.join-page .stripe-card-box {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+}
+
+.join-page .stripe-card-top {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.join-page .stripe-card-top input {
+    border: none !important;
+    width: 100%;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.join-page .stripe-card-top input:focus,
+.join-page .card-year:focus,
+.join-page .card-cvc:focus {
+    box-shadow: 0 0 0 2.5px rgba(0, 102, 255, 0.4);
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 0px;
+}
+
+.join-page .stripe-card-top input:focus,
+.join-page .card-cvc:focus {
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 6px;
+}
+
+.join-page .stripe-card-top input#card-num:focus {
+    border-top-right-radius: 6px;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.join-page .card-type-icons {
+    position: absolute;
+    right: 12px;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.join-page .card-type-icons img {
+    height: 16px;
+}
+
+.join-page .stripe-card-bottom {
+    display: flex;
+    align-items: center;
+}
+
+.join-page .card-year {
+    width: 50%;
+    border: none !important;
+    border-right: 1px solid #e0e0e0 !important;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.join-page .cvc-container {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.join-page .card-cvc {
+    width: 100%;
+    border: none !important;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.join-page .cvc-container svg {
+    position: absolute;
+    right: 12px;
+    width: 20px;
+    height: 20px;
+    stroke: #888;
+}
+
+/* Cardholder & Region Inputs */
+.join-page .input-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+}
+
+.join-page .input-group select {
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="%231a1a1a" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 32px;
+}
+
+/* Footer */
+.join-page .sub-fill-in-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 8px;
+    width: 380px;
+}
+
+/* Save Info Checkbox */
+.join-page .save-info-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px 14px;
+    background-color: #fff;
+}
+
+.join-page .terms-card {
+    padding: 0 4px;
+}
+
+/* Custom Checkbox */
+.join-page .custom-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.join-page .custom-checkbox input {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    accent-color: #000;
+}
+
+.join-page .cb-title {
+    display: block;
+    font-weight: 500;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.join-page .cb-desc {
+    display: block;
+    color: #666;
+    font-size: 13px;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+.join-page .cb-desc a {
+    color: #666;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}
+
+.join-page .cb-desc span {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    color: #666;
+}
+
+/* Subscribe Button */
+.join-page .subscribe-btn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: #000000;
+    color: var(--color-white);
+    padding: 16px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: background-color 0.15s;
+}
+
+.join-page .subscribe-btn:hover {
+    background-color: #333;
+}
+
+.join-page .sub-description {
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+}
+
+/* Powered By Stripe */
+.join-page .power-by-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: #888;
+    margin-top: 16px;
+}
+
+.join-page .power-left {
+    border-right: 1px solid #e0e0e0;
+    padding-right: 16px;
+}
+
+.join-page .power-left span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.join-page .power-left strong {
+    color: #a0a0a0;
+    font-size: 14px;
+}
+
+.join-page .power-right {
+    display: flex;
+    gap: 12px;
+}
+
+.join-page .power-right a {
+    color: #888;
+    text-decoration: none;
+}
+
+.join-page .power-right a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .join-page .pro-deal-title {
+        display: none;
+    }
+    .join-page .pro-deal-card {
+        width: 100%;
+        max-width: 380px;
+    }
+    .join-page .pro-deal-benefits{
+        border-top: none;
+    }
+    .join-page .sub-total {
+        display: none;
+    }
+    .join-page .total-due {
+        display: none;
+    }
+    .join-page .fill-in-header {
+        display: none;
+    }
+    .join-page .totals {
+        margin-top: 55px
+    }
+    .join-page .sub-fill-in {
+        max-width: 380px;
+    }
+    .join-page.main {
+        margin-top: 15px;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .join-page .main-right {
+        filter: none;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .join-page .main-left {
+        width: 100%;
+        max-width: 380px;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .join-page .subscriptions-overview {
+        margin-bottom: 10px;
+    }
+
+    .join-page .sub-price-info {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .join-page #main-price  {
+        display: inline-flex;
+        font-size: 26px;
+    }
+
+    .join-page .sub-price-info span{
+        text-wrap: nowrap;
+    }
+}
